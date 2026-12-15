@@ -1,11 +1,11 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
-import { 
-  FileText, Download, Filter, AlertCircle, 
-  CheckCircle, XCircle, User, Calendar 
+import {
+    FileText, Download, AlertCircle,
+    CheckCircle, XCircle, User
 } from 'lucide-react'
-import { 
-  api, DataTable, LoadingSpinner, StatusBadge, FilterBar 
+import {
+    api, DataTable, LoadingSpinner, StatusBadge, FilterBar
 } from '@erp-modules/shared'
 
 interface AuditLog {

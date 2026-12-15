@@ -1,5 +1,4 @@
-import React from 'react'
-import { Database, HardDrive, Upload, Table, FileText, Building } from 'lucide-react'
+import { Database as DatabaseIcon, HardDrive, Upload, Table, FileText, Building } from 'lucide-react'
 import { TabContainer } from '@erp-modules/shared'
 import Dashboard from './Dashboard'
 import Backups from './Backups'
@@ -13,7 +12,7 @@ export function DBAdminMain() {
     {
       id: 'dashboard',
       label: 'Dashboard',
-      icon: Database,
+      icon: DatabaseIcon,
       content: <Dashboard />,
     },
     {

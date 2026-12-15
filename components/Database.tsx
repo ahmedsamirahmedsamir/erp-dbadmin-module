@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { Database as DatabaseIcon, Table, Eye, Search } from 'lucide-react'
 import { api, DataTable, LoadingSpinner, EmptyState } from '@erp-modules/shared'
@@ -96,20 +96,6 @@ export default function Database() {
       ),
     },
   ]
-
-  // Dynamic columns for table data
-  const dataColumns = tableData?.columns.map(col => ({
-    accessorKey: col,
-    header: col,
-    cell: ({ row }: any) => {
-      const value = row.getValue(col)
-      return (
-        <span className="text-sm text-gray-900">
-          {value === null ? <span className="text-gray-400 italic">NULL</span> : String(value)}
-        </span>
-      )
-    },
-  })) || []
 
   if (tablesLoading) {
     return <LoadingSpinner text="Loading database tables..." />

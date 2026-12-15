@@ -69,19 +69,9 @@
 
 ## Next Steps for User
 
-### Immediate (Required for Use)
-1. Set up Go workspace:
-   ```bash
-   cd /Users/ahmedsamir/ai-workspace/linearbits-erp
-   go work init ./erp/backend ./dbadmin ./erp-dbadmin-module
-   ```
+### Local verification
 
-2. Verify imports:
-   ```bash
-   cd erp-dbadmin-module
-   go mod tidy
-   go build ./handlers/...
-   ```
+Follow the [current setup guide](WORKSPACE_SETUP.md) to build the UI and Go plugin from a standalone checkout.
 
 ### Optional (For Full Frontend)
 3. Copy full React components from `dbadmin/web/src/pages/`

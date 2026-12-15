@@ -6,7 +6,6 @@ import (
 	"strings"
 
 	"github.com/jmoiron/sqlx"
-	sdk "github.com/linearbits/erp-backend/pkg/module-sdk"
 	"go.uber.org/zap"
 )
 
@@ -18,7 +17,7 @@ type DBAdminPlugin struct {
 }
 
 // NewDBAdminPlugin creates a new plugin instance
-func NewDBAdminPlugin() sdk.ModulePlugin {
+func NewDBAdminPlugin() *DBAdminPlugin {
 	return &DBAdminPlugin{}
 }
 

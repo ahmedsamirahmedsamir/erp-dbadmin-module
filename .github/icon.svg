@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">Database cylinders with a verification seal</title>
+  <defs>
+    <linearGradient id="sky" x2=".74" y2="1">
+      <stop stop-color="#343780"/><stop offset="1" stop-color="#161638"/>
+    </linearGradient>
+    <linearGradient id="a" x1=".2" y1="0" x2=".65" y2="1">
+      <stop stop-color="#babfff"/><stop offset="1" stop-color="#7168ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="31" fill="url(#sky)" stroke="#babfff" stroke-width="2" stroke-opacity=".5"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M13 42V33Q13 13 34 13H55M73 115H94Q115 115 115 94V85" fill="none" stroke="#babfff" stroke-width="2" opacity=".25"/>
+    <path d="M25 70V87C25 106 95 106 95 87V70Z" fill="url(#a)" stroke="#161638" stroke-width="4"/><circle cx="38" cy="85" r="3" fill="#f7fcff"/><path d="M25 51V68C25 87 95 87 95 68V51Z" fill="url(#a)" stroke="#161638" stroke-width="4"/><circle cx="38" cy="66" r="3" fill="#f7fcff"/><path d="M25 32V49C25 68 95 68 95 49V32Z" fill="url(#a)" stroke="#161638" stroke-width="4"/><circle cx="38" cy="47" r="3" fill="#f7fcff"/><ellipse cx="60" cy="32" rx="35" ry="13" fill="#f7fcff" stroke="#161638" stroke-width="3"/><ellipse cx="60" cy="32" rx="22" ry="6" fill="#babfff"/><circle cx="89" cy="87" r="21" fill="#ffcf63" stroke="#161638" stroke-width="4"/><path d="M80 87L87 94L99 80" fill="none" stroke="#161638" stroke-width="5"/><g transform="translate(104 29) scale(0.6)"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z" fill="#ffcf63"/></g>
+  </g>
+</svg>

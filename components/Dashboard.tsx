@@ -1,4 +1,3 @@
-import React from 'react'
 import { Database, HardDrive, Activity, FileText, Users, Server } from 'lucide-react'
 import { ModuleDashboard, useModuleQuery } from '@erp-modules/shared'
 import { OverviewTab } from './tabs/OverviewTab'
